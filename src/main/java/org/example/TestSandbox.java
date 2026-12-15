@@ -5,23 +5,6 @@ import java.util.Arrays;
 import java.util.List;
 
 public class TestSandbox {
-
-    public static void main(String[] args) {
-        System.out.println("=== Avvio test ===");
-
-        // Esempio 1: test di una funzione
-        int[] numeri = {1, 2, 3, 4, 5};
-        int somma = sommaPari(numeri);
-        assertEquals(6, somma, "Somma numeri pari");
-
-        // Esempio 2: test su stringhe o liste
-        List<String> parole = new ArrayList<>(Arrays.asList("java", "test", "codice"));
-        parole.replaceAll(String::toUpperCase);
-        System.out.println("Lista maiuscola: " + parole);
-
-        // Inserisci qui il codice che vuoi provare
-    }
-
     // --- Metodi di supporto da testare ---
 
     public static int sommaPari(int[] array) {
